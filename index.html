@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="nl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline": "#6f7d84",
+              "on-surface-variant": "#546168",
+              "on-tertiary": "#faf8ff",
+              "inverse-on-surface": "#9a9da0",
+              "surface-dim": "#ccdce6",
+              "surface-container-low": "#eff4f9",
+              "surface-container-lowest": "#ffffff",
+              "primary": "#49607e",
+              "tertiary-container": "#dbddfe",
+              "on-background": "#28343b",
+              "surface-container": "#e7eff5",
+              "on-secondary": "#f7f9ff",
+              "on-secondary-fixed": "#3d3f44",
+              "tertiary-dim": "#4e516c",
+              "primary-dim": "#3d5471",
+              "error-container": "#fe8983",
+              "tertiary-fixed-dim": "#cdcfef",
+              "surface-container-highest": "#d7e5ed",
+              "on-error-container": "#752121",
+              "primary-container": "#d2e4ff",
+              "on-primary": "#f5f7ff",
+              "secondary-dim": "#515358",
+              "on-error": "#fff7f6",
+              "secondary": "#5d5f64",
+              "surface-bright": "#f7fafd",
+              "background": "#f7fafd",
+              "error": "#9f403d",
+              "tertiary-fixed": "#dbddfe",
+              "error-dim": "#4e0309",
+              "on-surface": "#28343b",
+              "on-primary-container": "#3c5370",
+              "on-primary-fixed-variant": "#465d7b",
+              "secondary-fixed-dim": "#d3d4da",
+              "secondary-fixed": "#e1e2e8",
+              "primary-fixed": "#d2e4ff",
+              "on-tertiary-fixed-variant": "#555873",
+              "inverse-surface": "#0b0f11",
+              "surface-variant": "#d7e5ed",
+              "primary-fixed-dim": "#bed6f9",
+              "on-primary-fixed": "#29415d",
+              "tertiary": "#5a5d78",
+              "secondary-container": "#e1e2e8",
+              "on-tertiary-fixed": "#393c55",
+              "inverse-primary": "#bed6f9",
+              "on-tertiary-container": "#4b4e69",
+              "on-secondary-container": "#4f5257",
+              "on-secondary-fixed-variant": "#595b61",
+              "surface-container-high": "#dfeaf1",
+              "surface-tint": "#49607e",
+              "outline-variant": "#a6b4bc",
+              "surface": "#f7fafd"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7fafd;
+            color: #28343b;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Suppressed for Login context per instructions (Transactional/Linear flow) -->
+<main class="min-h-screen flex flex-col items-center justify-center p-6 sm:p-12 bg-surface">
+<!-- Logo & Header Section -->
+<div class="w-full max-w-[440px] text-center mb-10">
+<div class="inline-flex items-center gap-2 mb-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="account_balance">account_balance</span>
+<span class="font-headline font-bold text-2xl tracking-tighter text-[#0A2540]">Administratiefhelder</span>
+</div>
+<h1 class="font-headline text-4xl font-bold tracking-tight text-on-surface mb-3">Welkom terug</h1>
+<p class="font-body text-on-surface-variant text-base">Beheer uw financiële administratie met gemak.</p>
+</div>
+<!-- Login Card -->
+<div class="w-full max-w-[440px] bg-surface-container-lowest rounded-xl shadow-[0px_12px_32px_rgba(10,37,64,0.06)] p-8 sm:p-10">
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="font-label text-sm font-medium text-on-surface" for="email">E-mailadres</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline-variant group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="mail">mail</span>
+</div>
+<input class="w-full pl-11 pr-4 py-3 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant text-on-surface outline-none" id="email" name="email" placeholder="naam@voorbeeld.nl" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="font-label text-sm font-medium text-on-surface" for="password">Wachtwoord</label>
+<a class="font-label text-xs font-semibold text-primary hover:text-primary-dim transition-colors" href="#">Wachtwoord vergeten?</a>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline-variant group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="lock">lock</span>
+</div>
+<input class="w-full pl-11 pr-4 py-3 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant text-on-surface outline-none" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Remember Me (Optional subtle touch) -->
+<div class="flex items-center space-x-2">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary/20 bg-surface-container-low" id="remember" type="checkbox"/>
+<label class="font-label text-xs text-on-surface-variant" for="remember">Onthoud mij op dit apparaat</label>
+</div>
+<!-- Login Button -->
+<button class="w-full py-4 bg-gradient-to-b from-primary-dim to-primary text-on-primary font-headline font-bold rounded-xl shadow-lg shadow-primary/10 active:scale-[0.98] transition-all hover:brightness-110" type="submit">
+                    Inloggen
+                </button>
+</form>
+<div class="mt-8 pt-8 border-t border-surface-container-high text-center">
+<p class="font-body text-sm text-on-surface-variant mb-4">Nog geen account?</p>
+<a class="inline-flex items-center px-6 py-2.5 bg-surface-container-high text-on-primary-fixed font-headline font-semibold rounded-lg hover:bg-surface-container-highest transition-colors active:scale-95" href="#">
+                    Nieuw account aanmaken
+                </a>
+</div>
+</div>
+<!-- Footer Info -->
+<footer class="mt-12 text-center max-w-sm">
+<div class="flex items-center justify-center gap-4 mb-4">
+<span class="flex items-center gap-1.5 text-xs text-outline font-medium">
+<span class="material-symbols-outlined text-base" data-icon="security">security</span>
+                    Beveiligde omgeving
+                </span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="flex items-center gap-1.5 text-xs text-outline font-medium">
+<span class="material-symbols-outlined text-base" data-icon="verified_user">verified_user</span>
+                    AVG Compliant
+                </span>
+</div>
+<p class="font-label text-[10px] uppercase tracking-widest text-outline-variant leading-relaxed">
+                © 2024 Administratiefhelder B.V. <br/>
+                Alle rechten voorbehouden.
+            </p>
+</footer>
+</main>
+<!-- BottomNavBar Suppressed for Login context per instructions -->
+</body></html>
